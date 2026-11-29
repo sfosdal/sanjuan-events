@@ -1006,6 +1006,70 @@
    "time": "20:30",
    "url": "https://www.ticketera.com/events/detail/maestra-vida-el-musical-de-ruben-blades",
    "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Maestra Vida: El Musical de Rubén Blades",
+   "date": "2026-11-28",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/maestra-vida-el-musical-de-ruben-blades",
+   "type": "arts"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "\"The Hayley Williams Show\"",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/hayley-williams",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Pops 2: Deck the Halls: A Symphonic Christmas",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/pops-2-deck-the-hall-a-symphonic-christmas",
+   "type": "concert"
+  },
+  {
+   "venue": "Bellas Artes de Caguas",
+   "title": "Gratitud",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/gratitud",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Gigantes de Carolina",
+   "date": "2026-11-28",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "La Fiesta Del Divorcio",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/la-fiesta-del-divorcio",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Maestra Vida: El Musical de Rubén Blades",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/maestra-vida-el-musical-de-ruben-blades",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Rawayana",
+   "date": "2026-11-28",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/rawayana",
+   "type": "concert"
   }
  ]
 }
