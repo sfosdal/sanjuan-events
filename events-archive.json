@@ -1070,6 +1070,38 @@
    "time": "20:30",
    "url": "https://www.ticketera.com/events/detail/rawayana",
    "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "La Fiesta Del Divorcio",
+   "date": "2026-11-29",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/la-fiesta-del-divorcio",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Maestra Vida: El Musical de Rubén Blades",
+   "date": "2026-11-29",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/maestra-vida-el-musical-de-ruben-blades",
+   "type": "arts"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Gigantes de Carolina",
+   "date": "2026-11-29",
+   "time": "16:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Rawayana",
+   "date": "2026-11-29",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/rawayana",
+   "type": "concert"
   }
  ]
 }
