@@ -1,16 +1,16 @@
 {
  "links": {
   "https://cba.pr.gov/": "2026-12-01",
-  "https://coliseodepuertorico.com/": "2026-11-29",
-  "https://ligapr.com/": "2026-11-29",
-  "https://senadoresdesanjuan.com/": "2026-11-29",
-  "https://vivobeachclub.com/": "2026-11-29",
-  "https://www.bellasartescaguas.com/": "2026-11-29",
-  "https://www.cocacolamusichall.com/": "2026-11-29",
-  "https://www.hotelrumbaosanjuan.com/": "2026-11-29"
+  "https://coliseodepuertorico.com/": "2026-12-02",
+  "https://ligapr.com/": "2026-12-02",
+  "https://senadoresdesanjuan.com/": "2026-12-02",
+  "https://vivobeachclub.com/": "2026-12-02",
+  "https://www.bellasartescaguas.com/": "2026-12-02",
+  "https://www.cocacolamusichall.com/": "2026-12-02"
  },
  "guard": {
   "https://bsnpr.com/": "2026-12-01",
+  "https://cba.pr.gov/": "2026-12-02",
   "https://coliseodepuertorico.com/": "2026-12-01",
   "https://ligapr.com/": "2026-12-01",
   "https://senadoresdesanjuan.com/": "2026-12-01",
