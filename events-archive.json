@@ -1150,6 +1150,40 @@
    "time": "20:00",
    "url": "https://www.ticketera.com/events/detail/una-cristiana-rookie",
    "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Dr. Seuss's How The Grinch Stole Christmas!",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/dr-seuss-how-the-grinch-stole-christmas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces 2026 45to Aniversario",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-2026-45to-aniversario",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Kany García – Puerta Abierta Tour",
+   "date": "2026-12-04",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/kany-garcia-puerta-abierta-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Mario VI 10 Años Sin Reírme",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://www.ticketera.com/events/detail/mario-vi-10-anos-sin-reirme",
+   "soldOut": true,
+   "type": "community"
   }
  ]
 }
