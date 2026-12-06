@@ -5,8 +5,7 @@
    "title": "Conciertos Clásicos",
    "date": "2026-09-05",
    "time": "19:00",
-   "url": "https://www.ticketera.com/events/detail/conciertos-clasicos-2026-2027",
-   "type": "concert"
+   "url": "https://www.ticketera.com/events/detail/conciertos-clasicos-2026-2027"
   },
   {
    "venue": "Puerto Rico Convention Center",
@@ -1184,6 +1183,71 @@
    "url": "https://www.ticketera.com/events/detail/mario-vi-10-anos-sin-reirme",
    "soldOut": true,
    "type": "community"
+  },
+  {
+   "venue": "Puerto Rico Convention Center",
+   "title": "Inflalandia - Christmas Park",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "url": "https://www.ticketera.com/events/detail/inflalandia-christmas-park-1",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Concierto Familiar 2",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "url": "https://www.ticketera.com/events/detail/concierto-familiar-2",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "El Duelo del Caribe: República Dominicana vs. Puerto Rico Béisbol",
+   "date": "2026-12-05",
+   "time": "19:21",
+   "url": "https://www.ticketera.com/events/detail/el-duelo-del-caribe-republica-dominicana-vs-puerto-rico",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "La Fiesta Del Divorcio",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/la-fiesta-del-divorcio",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Dr. Seuss's How The Grinch Stole Christmas!",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/dr-seuss-how-the-grinch-stole-christmas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces 2026 45to Aniversario",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-2026-45to-aniversario",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Kany García – Puerta Abierta Tour",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/kany-garcia-puerta-abierta-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Stryper - Four Decades & Counting",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/stryper-four-decades-counting",
+   "type": "concert"
   }
  ]
 }
