@@ -1248,6 +1248,54 @@
    "time": "20:30",
    "url": "https://www.ticketera.com/events/detail/stryper-four-decades-counting",
    "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "La Fiesta Del Divorcio",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/la-fiesta-del-divorcio",
+   "type": "arts"
+  },
+  {
+   "venue": "Puerto Rico Convention Center",
+   "title": "International Puerto Rico Tattoo Convention 2026",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/international-puerto-rico-tattoo-convention-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Elsewhere in San Juan",
+   "title": "International Puerto Rico Tattoo Convention 2026",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/international-puerto-rico-tattoo-convention-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces 2026 45to Aniversario",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-2026-45to-aniversario",
+   "type": "arts"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Mario VI 10 Años Sin Reírme",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "url": "https://www.ticketera.com/events/detail/mario-vi-10-anos-sin-reirme",
+   "type": "community"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Kany García – Puerta Abierta Tour",
+   "date": "2026-12-06",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/kany-garcia-puerta-abierta-tour",
+   "type": "concert"
   }
  ]
 }
