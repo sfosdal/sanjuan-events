@@ -1296,6 +1296,22 @@
    "time": "20:30",
    "url": "https://www.ticketera.com/events/detail/kany-garcia-puerta-abierta-tour",
    "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Criollos de Caguas",
+   "date": "2026-12-07",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Kany García – Puerta Abierta Tour",
+   "date": "2026-12-07",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/kany-garcia-puerta-abierta-tour",
+   "type": "concert"
   }
  ]
 }
