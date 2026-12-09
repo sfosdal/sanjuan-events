@@ -1312,6 +1312,14 @@
    "time": "20:30",
    "url": "https://www.ticketera.com/events/detail/kany-garcia-puerta-abierta-tour",
    "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Leones de Ponce",
+   "date": "2026-12-08",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
   }
  ]
 }
