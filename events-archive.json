@@ -1320,6 +1320,14 @@
    "time": "19:21:00",
    "url": "https://www.ticketera.com/events/category/deportes",
    "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Gigantes de Carolina",
+   "date": "2026-12-09",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
   }
  ]
 }
