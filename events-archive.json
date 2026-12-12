@@ -1336,6 +1336,47 @@
    "time": "19:21:00",
    "url": "https://senadoresdesanjuan.com/",
    "type": "sports"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "No Digas Nombres",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/no-digas-nombres",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Dr. Seuss's How The Grinch Stole Christmas!",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/dr-seuss-how-the-grinch-stole-christmas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces y el Rey de los Ratones",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-y-el-rey-de-los-ratones-2",
+   "type": "community"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Arcángel - La Última Parada: La 8va Maravilla World Tour",
+   "date": "2026-12-11",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Moneró Café Teatro",
+   "title": "Charlie Sepúlveda - Navi Jazz",
+   "date": "2026-12-11",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/charlie-sepulveda-navi-jazz-1",
+   "type": "concert"
   }
  ]
 }
