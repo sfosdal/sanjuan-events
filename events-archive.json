@@ -1377,6 +1377,48 @@
    "time": "20:30",
    "url": "https://www.ticketera.com/events/detail/charlie-sepulveda-navi-jazz-1",
    "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Dr. Seuss's How The Grinch Stole Christmas!",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://www.ticketera.com/events/detail/dr-seuss-how-the-grinch-stole-christmas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Dr. Seuss's How The Grinch Stole Christmas!",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/dr-seuss-how-the-grinch-stole-christmas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Menudo 50",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/menudo50",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces y el Rey de los Ratones",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-y-el-rey-de-los-ratones-2",
+   "type": "community"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Arcángel - La Última Parada: La 8va Maravilla World Tour",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
+   "type": "concert"
   }
  ]
 }
