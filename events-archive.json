@@ -1419,6 +1419,30 @@
    "time": "20:30",
    "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
    "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces y el Rey de los Ratones",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-y-el-rey-de-los-ratones-2",
+   "type": "community"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Natalia Jiménez",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://www.ticketera.com/events/detail/natalia-jimenez",
+   "type": "concert"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Arcángel - La Última Parada: La 8va Maravilla World Tour",
+   "date": "2026-12-13",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
+   "type": "concert"
   }
  ]
 }
