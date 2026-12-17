@@ -1451,6 +1451,22 @@
    "time": "19:00",
    "url": "https://www.ticketera.com/events/detail/between-stars",
    "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "San Juan Bowl",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/san-juan-bowl",
+   "type": "sports"
+  },
+  {
+   "venue": "Bellas Artes de Caguas",
+   "title": "Mamma Mia!",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/mamma-mia",
+   "type": "community"
   }
  ]
 }
