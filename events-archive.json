@@ -1475,6 +1475,46 @@
    "time": "21:00",
    "url": "https://www.ticketera.com/events/detail/keropi-sanchez-sorpresa-navidena",
    "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Concierto Tradicional de Navidad",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/concierto-tradicional-de-navidad",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Gigantes de Carolina",
+   "date": "2026-12-18",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Les Misérables",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/les-miserables",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Arcángel - La Última Parada: La 8va Maravilla World Tour",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Comedy Lab Showcase",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://www.ticketera.com/events/detail/comedy-lab-showcase-4",
+   "type": "arts"
   }
  ]
 }
