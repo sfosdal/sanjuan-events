@@ -5,7 +5,8 @@
    "title": "Conciertos Clásicos",
    "date": "2026-09-05",
    "time": "19:00",
-   "url": "https://www.ticketera.com/events/detail/conciertos-clasicos-2026-2027"
+   "url": "https://www.ticketera.com/events/detail/conciertos-clasicos-2026-2027",
+   "type": "concert"
   },
   {
    "venue": "Puerto Rico Convention Center",
@@ -1515,6 +1516,62 @@
    "time": "21:00",
    "url": "https://www.ticketera.com/events/detail/comedy-lab-showcase-4",
    "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Les Misérables",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/les-miserables",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Concierto Tradicional de Navidad",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/concierto-tradicional-de-navidad",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Gigantes de Carolina",
+   "date": "2026-12-19",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "¡Qué Junte! - Los Duros de la Comedia",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/que-junte-los-duros-de-la-comedia",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Les Misérables",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/les-miserables",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Arcángel - La Última Parada: La 8va Maravilla World Tour",
+   "date": "2026-12-19",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "George Michael Reborn",
+   "date": "2026-12-19",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/george-michael-reborn",
+   "type": "concert"
   }
  ]
 }
